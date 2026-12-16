@@ -8,15 +8,15 @@ An interactive customer churn analytics project developed using **Microsoft Powe
 
 ### 1. Home Page — Conventional Churn Analysis
 
-![Customer Churn Home Page](Dashboard%20Screenshots/Home%20Page.png)
+![Customer Churn Home Page](<Dashboard Screenshots/1. Home Page.png>)
 
 ### 2. Key Influencers Analysis
 
-![Customer Churn Key Influencers](Dashboard%20Screenshots/Key%20Influencers.png)
+![Customer Churn Key Influencers](<Dashboard Screenshots/2. Key Influencers.png>)
 
 ### 3. High Churn Analysis — Decomposition Tree
 
-![High Churn Analysis](Dashboard%20Screenshots/High%20Churn%20Analysis.png)
+![High Churn Analysis](<Dashboard Screenshots/3. High Churn Analysis.png>)
 
 ---
 
