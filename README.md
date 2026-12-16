@@ -8,15 +8,15 @@ An interactive customer churn analytics project developed using **Microsoft Powe
 
 ### 1. Home Page — Conventional Churn Analysis
 
-![Customer Churn Dashboard - Home Page](Home%20Page.png)
+![Customer Churn Home Page](Dashboard%20Screenshots/Home%20Page.png)
 
 ### 2. Key Influencers Analysis
 
-![Customer Churn - Key Influencers](Key%20Influencers.png)
+![Customer Churn Key Influencers](Dashboard%20Screenshots/Key%20Influencers.png)
 
 ### 3. High Churn Analysis — Decomposition Tree
 
-![Customer Churn - High Churn Analysis](High%20Churn%20Analysis.png)
+![High Churn Analysis](Dashboard%20Screenshots/High%20Churn%20Analysis.png)
 
 ---
 
@@ -53,6 +53,7 @@ The dataset contains customer demographics, geographical information, account de
 An interactive dashboard designed to monitor customer churn through KPI cards, charts, and slicers.
 
 **Key components:**
+
 - Total Customers
 - Churned Customers
 - Retained Customers
@@ -64,6 +65,7 @@ An interactive dashboard designed to monitor customer churn through KPI cards, c
 - Product usage and churn analysis
 
 **Interactive filters:**
+
 - Geography
 - Age Group
 - Gender
@@ -73,6 +75,7 @@ An interactive dashboard designed to monitor customer churn through KPI cards, c
 Power BI's built-in Key Influencers visual was used to identify factors associated with customer churn.
 
 The analysis explored:
+
 - Credit Score
 - Number of Products
 - Age
@@ -89,6 +92,7 @@ The visual also identified customer segments with comparatively higher churn rat
 The Decomposition Tree was implemented to explore churned customers across multiple business dimensions.
 
 It enables interactive investigation of customer attrition by factors such as:
+
 - Customer Activity Status
 - Geography
 - Age
@@ -101,15 +105,10 @@ It enables interactive investigation of customer attrition by factors such as:
 The analysis revealed several important patterns:
 
 1. **Overall Churn:** 2,037 customers out of 10,000 had exited, resulting in a churn rate of 20.37%.
-
 2. **Geographical Variation:** Germany recorded the highest churn rate at 32.44%, compared with France at 16.15% and Spain at 16.67%.
-
 3. **Gender-Based Churn:** Female customers recorded a churn rate of 25.07%, compared with 16.46% for male customers.
-
 4. **Age-Based Churn:** Customers aged 50–59 recorded the highest age-group churn rate at 56.04%.
-
 5. **Customer Activity:** Inactive members had a higher churn rate of 26.85%, compared with 14.27% among active members.
-
 6. **AI-Powered Analysis:** Key Influencers identified several customer characteristics associated with higher churn, while the Decomposition Tree enabled deeper exploration of high-churn segments.
 
 ## 💡 Business Recommendations
