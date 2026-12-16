@@ -2,15 +2,23 @@
 
 An interactive customer churn analytics project developed using **Microsoft Power BI Desktop**, combining conventional business intelligence with AI-powered analytical capabilities to identify customer attrition patterns, explore churn drivers, and uncover high-risk customer segments.
 
+---
+
 ## 📊 Dashboard Preview
 
-Explore the three dashboard views:
+### 1. Home Page — Conventional Churn Analysis
 
-| Dashboard | Preview |
-|---|---|
-| Home Page — Conventional Churn Analysis | [View Dashboard Screenshot](Home%20Page.png) |
-| Key Influencers Analysis | [View Dashboard Screenshot](Key%20Influencers.png) |
-| High Churn Analysis — Decomposition Tree | [View Dashboard Screenshot](High%20Churn%20Analysis.png) |
+![Customer Churn Dashboard - Home Page](Home%20Page.png)
+
+### 2. Key Influencers Analysis
+
+![Customer Churn - Key Influencers](Key%20Influencers.png)
+
+### 3. High Churn Analysis — Decomposition Tree
+
+![Customer Churn - High Churn Analysis](High%20Churn%20Analysis.png)
+
+---
 
 ## 🎯 Business Objective
 
@@ -20,10 +28,10 @@ To analyse customer churn patterns, identify factors associated with customer at
 
 **Dataset:** Bank Customer Churn Dataset
 
-- Total customers: 10,000
-- Churned customers: 2,037
-- Retained customers: 7,963
-- Overall churn rate: 20.37%
+- Total Customers: 10,000
+- Churned Customers: 2,037
+- Retained Customers: 7,963
+- Overall Churn Rate: 20.37%
 
 The dataset contains customer demographics, geographical information, account details, product usage, and customer activity information.
 
@@ -134,10 +142,9 @@ This project demonstrates how Power BI can be used to transform raw customer dat
 
 By combining conventional reporting with AI-powered analytical features, the dashboard provides a structured approach to understanding customer churn, exploring potential attrition drivers, and identifying customer segments that may require retention attention.
 
-**Project Status:** Completed
+---
 
-**Project Type:** Business Intelligence & Customer Analytics
-
-**Tool:** Microsoft Power BI Desktop
-
+**Project Status:** Completed  
+**Project Type:** Business Intelligence & Customer Analytics  
+**Tool:** Microsoft Power BI Desktop  
 **Portfolio:** AI-Enabled Business Analytics Collection
